@@ -36,8 +36,9 @@ public class RobotContainer {
   // Subsystems
   private final Drive drive;
 
-  // Controller
-  private final CommandXboxController controller = new CommandXboxController(0);
+  // TEAM TODO: Match the driver Xbox controller's port in the Driver Station.
+  private static final int DRIVER_CONTROLLER_PORT = 0;
+  private final CommandXboxController controller = new CommandXboxController(DRIVER_CONTROLLER_PORT);
 
   // Dashboard inputs
   private final LoggedDashboardChooser<Command> autoChooser;
